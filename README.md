@@ -4,9 +4,14 @@
 
 I build AI agents and automation end to end: LLM tool use, voice and messaging agents, web research agents, n8n and Make workflows, API and webhook integrations.
 
-## Shipped product
+## Arcanova products
 
-**AirMate**, a smart air vent with temperature and humidity sensors: PCB, servo mechanics and a companion app on the [App Store](https://apps.apple.com/ae/app/airmate-control/id6758720633) and [Google Play](https://play.google.com/store/apps/details?id=com.arcanova.airmate.app). See it at [arcanovatech.com](https://arcanovatech.com/product/2).
+| Product | What it is | Status |
+|---|---|---|
+| [AirMate](https://arcanovatech.com/product/2) | Smart air vent with temperature and humidity sensors: PCB, servo mechanics, companion app on the [App Store](https://apps.apple.com/ae/app/airmate-control/id6758720633) and [Google Play](https://play.google.com/store/apps/details?id=com.arcanova.airmate.app) | On sale |
+| [LineMate](https://arcanovatech.com/product/4) | Voice agent that holds real phone calls over a SIM card: Raspberry Pi and a speech-to-speech model | Pilot testing |
+| [Vox Mate](https://arcanovatech.com/product/1) ([Accessibility Chess](https://accessibilitychess.com)) | Voice-controlled chessboard that moves the pieces: Raspberry Pi, Arduino, Stockfish, voice moves | Working prototype |
+| [Educational electronics board](https://arcanovatech.com/product/3) | ESP32-S3 board with Nabd, an Arabic-first block-coding platform | In development |
 
 ## Open source
 
@@ -15,12 +20,9 @@ I build AI agents and automation end to end: LLM tool use, voice and messaging a
 | [WaaAgent](https://github.com/updowner/WaaAgent-) | WhatsApp AI agent engine: Node.js, DeepSeek, SQLite conversation memory, web dashboard, Docker |
 | [Shaqlaba](https://github.com/updowner/Shaqlaba) | Windows tool that fixes Arabic/English text typed in the wrong keyboard layout |
 
-## Also built (private code)
+## Also built
 
 - A research agent, delivered and running, that discovers and verifies UAE organisations supporting people of determination, with a stored source for every claim.
-- [LineMate](https://arcanovatech.com/product/4), a voice agent that holds real phone calls over a SIM card (Raspberry Pi and a speech-to-speech model), now in pilot testing.
-- Nabd, an Arabic-first block-coding platform for our ESP32-S3 board.
-- [Accessibility Chess](https://accessibilitychess.com): an assistive robotic chess set with Raspberry Pi, Arduino, Stockfish and voice moves.
 
 ## Stack
 
