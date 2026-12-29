@@ -4,6 +4,10 @@
 
 I build AI agents and automation end to end: LLM tool use, voice and messaging agents, web research agents, n8n and Make workflows, API and webhook integrations.
 
+## Shipped product
+
+**AirMate**, a smart air vent with temperature and humidity sensors: PCB, servo mechanics and a companion app on the [App Store](https://apps.apple.com/ae/app/airmate-control/id6758720633) and [Google Play](https://play.google.com/store/apps/details?id=com.arcanova.airmate.app). See it at [arcanovatech.com](https://arcanovatech.com/product/2).
+
 ## Open source
 
 | Project | What it is |
@@ -14,7 +18,7 @@ I build AI agents and automation end to end: LLM tool use, voice and messaging a
 ## Also built (private code)
 
 - A research agent, delivered and running, that discovers and verifies UAE organisations supporting people of determination, with a stored source for every claim.
-- A voice agent that holds real phone calls over a SIM card (Raspberry Pi and a speech-to-speech model), now in pilot testing.
+- [LineMate](https://arcanovatech.com/product/4), a voice agent that holds real phone calls over a SIM card (Raspberry Pi and a speech-to-speech model), now in pilot testing.
 - Nabd, an Arabic-first block-coding platform for our ESP32-S3 board.
 - [Accessibility Chess](https://accessibilitychess.com): an assistive robotic chess set with Raspberry Pi, Arduino, Stockfish and voice moves.
 
